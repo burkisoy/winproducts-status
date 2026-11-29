@@ -51,6 +51,7 @@ sites:
 secrets: [SECRET_SITE, AUTH_HEALTH_URL, AUTH_PUBLISHABLE_KEY, STORES_DISCOVERY_URL, PRODUCTS_FILTER_URL, ADS_FILTER_URL]
 skipDeleteIssues: true
 workflowSchedule:
+  uptime: "4-59/5 * * * *"
   summary: "17 0 * * *"
   graphs: "33 0 * * *"
   updateTemplate: "23 2 * * *"
