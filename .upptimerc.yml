@@ -59,6 +59,10 @@ workflowSchedule:
 
 status-website:
   cname: status.winproducts.io
+  robotsText: |
+    User-agent: *
+    Allow: /
+    Sitemap: https://status.winproducts.io/sitemap.xml
   name: WinProducts Status
   theme: dark
   logoUrl: https://raw.githubusercontent.com/burkisoy/winproducts-status/master/assets/winproducts.png
