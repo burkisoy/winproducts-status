@@ -52,7 +52,7 @@ secrets: [SECRET_SITE, AUTH_HEALTH_URL, AUTH_PUBLISHABLE_KEY, STORES_DISCOVERY_U
 skipDeleteIssues: true
 
 status-website:
-  baseUrl: /winproducts-status
+  cname: status.winproducts.io
   name: WinProducts Status
   theme: dark
   logoUrl: https://raw.githubusercontent.com/burkisoy/winproducts-status/master/assets/winproducts.png
