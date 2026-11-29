@@ -1,31 +1,41 @@
-# Change these first
-owner: upptime # Your GitHub organization or username, where this repository lives
-repo: upptime # The name of this repository
+owner: burkisoy
+repo: winproducts-status
 
 sites:
-  - name: Google
-    url: https://www.google.com
-  - name: Wikipedia
-    url: https://en.wikipedia.org
-  - name: Hacker News
-    url: https://news.ycombinator.com
-  - name: Secret Site
+  - name: Web app
+    url: https://winproducts.io/
+    expectedStatusCodes: [200]
+    __dangerous__body_down_if_text_missing: '<title>WinProducts'
+    icon: https://winproducts.io/brand/winproducts-glass-96.png
+  - name: API
     url: $SECRET_SITE
+    expectedStatusCodes: [200]
+    __dangerous__body_down_if_text_missing: '"status":"ok"'
+    icon: https://winproducts.io/brand/winproducts-glass-96.png
+  - name: Sign-in page
+    url: https://winproducts.io/login
+    expectedStatusCodes: [200]
+    __dangerous__body_down_if_text_missing: '<title>Sign in | WinProducts</title>'
+    icon: https://winproducts.io/brand/winproducts-glass-96.png
+  - name: Extension setup
+    url: https://winproducts.io/extension/install
+    expectedStatusCodes: [200]
+    __dangerous__body_down_if_text_missing: '<title>Set up WinProducts Extension</title>'
+    icon: https://winproducts.io/brand/winproducts-glass-96.png
+
+secrets: [SECRET_SITE]
+skipDeleteIssues: true
 
 status-website:
-  # Add your custom domain name, or remove the `cname` line if you don't have a domain
-  # Uncomment the `baseUrl` line if you don't have a custom domain and add your repo name there
-  cname: demo.upptime.js.org
-  # baseUrl: /your-repo-name
-  logoUrl: https://raw.githubusercontent.com/upptime/upptime.js.org/master/static/img/icon.svg
-  name: Upptime
-  introTitle: "**Upptime** is the open-source uptime monitor and status page, powered entirely by GitHub."
-  introMessage: This is a sample status page which uses **real-time** data from our [GitHub repository](https://github.com/upptime/upptime). No server required — just GitHub Actions, Issues, and Pages. [**Get your own for free**](https://github.com/upptime/upptime)
+  baseUrl: /winproducts-status
+  name: WinProducts Status
+  theme: dark
+  logoUrl: https://raw.githubusercontent.com/burkisoy/winproducts-status/master/assets/winproducts.png
+  favicon: https://raw.githubusercontent.com/burkisoy/winproducts-status/master/assets/winproducts.png
+  introTitle: "**WinProducts** service status"
+  introMessage: "Availability and response times for the WinProducts website, API, sign-in page and extension setup. See current incidents and past maintenance below."
   navbar:
     - title: Status
       href: /
-    - title: GitHub
-      href: https://github.com/$OWNER/$REPO
-
-# Upptime also supports notifications, assigning issues, and more
-# See https://upptime.js.org/docs/configuration
+    - title: WinProducts
+      href: https://winproducts.io/
