@@ -6,47 +6,47 @@ sites:
     url: https://winproducts.io/
     expectedStatusCodes: [200]
     __dangerous__body_down_if_text_missing: '<title>WinProducts'
-    icon: https://winproducts.io/brand/winproducts-glass-96.png
+    icon: https://winproducts.io/brand/winproducts-glass-96.png?v=target
   - name: API
     url: $SECRET_SITE
     expectedStatusCodes: [200]
     __dangerous__body_down_if_text_missing: '"status":"ok"'
-    icon: https://winproducts.io/brand/winproducts-glass-96.png
+    icon: https://winproducts.io/brand/winproducts-glass-96.png?v=target
   - name: Sign-in page
     url: https://winproducts.io/login
     expectedStatusCodes: [200]
     __dangerous__body_down_if_text_missing: '<title>Sign in | WinProducts</title>'
-    icon: https://winproducts.io/brand/winproducts-glass-96.png
+    icon: https://winproducts.io/brand/winproducts-glass-96.png?v=target
   - name: Sign-in service
     url: $AUTH_HEALTH_URL
     headers:
       - "apikey: $AUTH_PUBLISHABLE_KEY"
     expectedStatusCodes: [200]
     __dangerous__body_down_if_text_missing: '"GoTrue"'
-    icon: https://winproducts.io/brand/winproducts-glass-96.png
+    icon: https://winproducts.io/brand/winproducts-glass-96.png?v=target
   - name: Stores discovery
     url: $STORES_DISCOVERY_URL
     expectedStatusCodes: [200]
     __dangerous__body_down_if_text_missing: '"stores":['
     maxResponseTime: 5000
-    icon: https://winproducts.io/brand/winproducts-glass-96.png
+    icon: https://winproducts.io/brand/winproducts-glass-96.png?v=target
   - name: Products category filter
     url: $PRODUCTS_FILTER_URL
     expectedStatusCodes: [200]
     __dangerous__body_down_if_text_missing: '"cards":['
     maxResponseTime: 5000
-    icon: https://winproducts.io/brand/winproducts-glass-96.png
+    icon: https://winproducts.io/brand/winproducts-glass-96.png?v=target
   - name: Ads video filter
     url: $ADS_FILTER_URL
     expectedStatusCodes: [200]
     __dangerous__body_down_if_text_missing: '"items":['
     maxResponseTime: 5000
-    icon: https://winproducts.io/brand/winproducts-glass-96.png
+    icon: https://winproducts.io/brand/winproducts-glass-96.png?v=target
   - name: Extension setup
     url: https://winproducts.io/extension/install
     expectedStatusCodes: [200]
     __dangerous__body_down_if_text_missing: '<title>Set up WinProducts Extension</title>'
-    icon: https://winproducts.io/brand/winproducts-glass-96.png
+    icon: https://winproducts.io/brand/winproducts-glass-96.png?v=target
 
 secrets: [SECRET_SITE, AUTH_HEALTH_URL, AUTH_PUBLISHABLE_KEY, STORES_DISCOVERY_URL, PRODUCTS_FILTER_URL, ADS_FILTER_URL]
 skipDeleteIssues: true
@@ -66,7 +66,7 @@ status-website:
   name: WinProducts Status
   theme: dark
   logoUrl: https://raw.githubusercontent.com/burkisoy/winproducts-status/master/assets/winproducts.png
-  favicon: https://raw.githubusercontent.com/burkisoy/winproducts-status/master/assets/winproducts.png
+  favicon: https://raw.githubusercontent.com/burkisoy/winproducts-status/master/assets/winproducts-round.png
   introTitle: "**WinProducts** service status"
   introMessage: "Check availability and response times for WinProducts. Discovery checks cover the public stores list, a product category and a video ad filter."
   navbar:
