@@ -40,18 +40,20 @@
     "url": "https://winproducts.io/login",
     "icon": "https://winproducts.io/brand/winproducts-glass-96.png?v=target",
     "slug": "sign-in-page",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 599,
-    "timeDay": 679,
-    "timeWeek": 556,
-    "timeMonth": 599,
-    "timeYear": 599,
-    "dailyMinutesDown": {}
+    "time": 585,
+    "timeDay": 386,
+    "timeWeek": 504,
+    "timeMonth": 585,
+    "timeYear": 585,
+    "dailyMinutesDown": {
+      "2026-12-27": 0
+    }
   },
   {
     "name": "Sign-in service",
